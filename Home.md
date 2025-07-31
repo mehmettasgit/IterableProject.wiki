@@ -18,7 +18,7 @@ If you wanted a List<User> instead, you would have to cast it like this:
 @SuppressWarnings("unchecked")
 List<User> users = (List<User>) userRepository.findAll();
 
-This not only clutters your code but also introduces the risk of a ClassCastException at runtime.
+
 ---------------------------------------------------------------------------------------------------------------
 
 ## **flowchart TD**
